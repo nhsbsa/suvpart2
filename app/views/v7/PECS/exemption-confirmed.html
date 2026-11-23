@@ -31,14 +31,14 @@ An exemption has been found
 <div class="nhsuk-grid-row">
   <div class="nhsuk-grid-column-one-half">
 
-    <h1>An exemption has been confirmed</h1>
+    
     <div class="nhsuk-card" style="background: #005EB8; margin-top: 0;">
       <div class="nhsuk-card__content">
-        <h2 class="nhsuk-card__heading" style="text-align: center; color: white;">
-          Thank you
-        </h2>
+        <h1 class="nhsuk-card__heading" style="text-align: center; color: white;">
+          An exemption has been confirmed
+        </h1>
 
-        <h2 class="nhsuk-card__content" style="text-align: center; color: white;">Your case has now been closed.</h2>
+        <h2 class="nhsuk-card__content" style="text-align: center; color: white;">This case has now been closed.</h2>
 
 
 
@@ -47,39 +47,11 @@ An exemption has been found
 
 
 
-  <p>We have matched an exemption based on the details you have given.</p>
+  <p>If the patient has other open cases, you will need to check their exemption on those records.</p>
 
-
-  <div class="nhsuk-inset-text">
-    <span class="nhsuk-u-visually-hidden">Information: </span>
-    <p>{{ data.fullName or "Jack Burton" }}</p>
-    <p>Reference number {{ data.referenceNumber }}</p>
-  </div>
-
-  <p><a href="">Print this page</a></p>
-
-  <h2>How to avoid a future enquiry letter</h2>
-  <p>We match exemptions using a combination of your:</p>
-  <ul>
-    <li>name</li>
-    <li>address</li>
-    <li>date of birth</li>
-    <li>NHS number</li>
-  </ul>
-  <p>Make sure these are correct at your GP surgery, dental practice, and any benefits organisations.</p>
-  <p>If any of your details are not up to date, you may receive another enquiry letter in the future.</p>
-
-  {% if data.claimBenefits === "universal-credit" %}
-
-  <h3>Universal Credit</h2>
-    <p>If you get Universal Credit, your entitlement to help with your health costs can change. It depends on your
-      take-home pay in the last assessment period.</p>
-    <p><a href="https://www.nhsbsa.nhs.uk/check-if-youre-eligible-help/getting-benefits/hwhc-universal-credit">Read more
-        about Universal Credit exemptions</a>.</p>
-    {% endif %}
 
      <form action="view-pcn-closed" method="POST" id="form">
-         <button class="nhsuk-button" id="button" type="submit">Submit</button>
+         <button class="nhsuk-button" id="button" type="submit">Go to patient details screen</button>
       </form>
 
     </div>
